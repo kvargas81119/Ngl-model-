@@ -1,0 +1,22 @@
+[
+  {"player": "Connor McDavid",   "prop": "shots",   "line": 3.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Connor McDavid",   "prop": "points",  "line": 1.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Connor McDavid",   "prop": "assists",  "line": 0.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Connor McDavid",   "prop": "goals",   "line": 0.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Leon Draisaitl",   "prop": "shots",   "line": 3.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Leon Draisaitl",   "prop": "points",  "line": 1.5,  "opponent": "CGY", "is_home": true},
+  {"player": "Auston Matthews",  "prop": "shots",   "line": 4.5,  "opponent": "MTL", "is_home": false},
+  {"player": "Auston Matthews",  "prop": "goals",   "line": 0.5,  "opponent": "MTL", "is_home": false},
+  {"player": "Nathan MacKinnon", "prop": "shots",   "line": 3.5,  "opponent": "VGK", "is_home": true},
+  {"player": "Nathan MacKinnon", "prop": "points",  "line": 1.5,  "opponent": "VGK", "is_home": true},
+  {"player": "David Pastrnak",   "prop": "shots",   "line": 3.5,  "opponent": "PIT", "is_home": true},
+  {"player": "David Pastrnak",   "prop": "goals",   "line": 0.5,  "opponent": "PIT", "is_home": true},
+  {"player": "Nikita Kucherov",  "prop": "assists", "line": 0.5,  "opponent": "DET", "is_home": false},
+  {"player": "Nikita Kucherov",  "prop": "points",  "line": 1.5,  "opponent": "DET", "is_home": false},
+  {"player": "Brock Boeser",     "prop": "shots",   "line": 2.5,  "opponent": "SEA", "is_home": true},
+  {"player": "Brock Boeser",     "prop": "toi",     "line": 16.5, "opponent": "SEA", "is_home": true},
+  {"player": "Rasmus Dahlin",    "prop": "shots",   "line": 2.5,  "opponent": "PHI", "is_home": false},
+  {"player": "Rasmus Dahlin",    "prop": "blocks",  "line": 1.5,  "opponent": "PHI", "is_home": false},
+  {"player": "Mark Scheifele",   "prop": "hits",    "line": 2.5,  "opponent": "MIN", "is_home": true},
+  {"player": "Mark Scheifele",   "prop": "shots",   "line": 2.5,  "opponent": "MIN", "is_home": true}
+]
